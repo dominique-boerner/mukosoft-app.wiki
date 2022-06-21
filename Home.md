@@ -16,14 +16,14 @@ Cystic fibrosis is a congenital metabolic disease in which viscous mucus develop
 
 Life with cystic fibrosis is anything but easy. Combining the daily intake of medication, inhalations, physiotherapy, high-calorie diet and daily exercise with normal daily life is a great challenge.  A lot of self-discipline and organization is necessary to manage all these things alone. It is therefore all the more important to help the patients.
 
-### medication reminding
+**medication reminding**
 
-### organizing medications
+**organizing medications**
 
-### ideas for cooking
+**ideas for cooking**
 
-### recording vital data
+**recording vital data**
 
-### all documents always with you
+**all documents always with you**
 
 ## driven by the community
