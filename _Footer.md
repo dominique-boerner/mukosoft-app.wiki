@@ -1,1 +1,1 @@
-[website](https://mukosoft.de/) | [contact](kontakt@mukosoft.de)
+[Website](https://mukosoft.de/) | [Contact](kontakt@mukosoft.de)
