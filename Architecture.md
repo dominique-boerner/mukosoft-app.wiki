@@ -12,6 +12,11 @@ User data is stored locally on the users' end devices. This includes:
 * Vitaldata
 * User specific data (name, birthdate,...)
 
-The data itself is stored FHIR R4 compliant.
+The data itself is stored FHIR R4 compliant. A local PouchDB is used for storing the data.
 
+## Further links
+* [FHIR](https://www.hl7.org/fhir/)
+* [PouchDB](https://pouchdb.com)
+* [Capacitor](https://capacitorjs.com)
+* [Ionic](https://ionicframework.com)
 
